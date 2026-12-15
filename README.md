@@ -124,6 +124,7 @@ A collection of LeetCode Problems Solved
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/iZiaur/LeetCode-Problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/iZiaur/LeetCode-Problems/tree/master/0055-jump-game) |
@@ -514,6 +515,7 @@ A collection of LeetCode Problems Solved
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/iZiaur/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/iZiaur/LeetCode-Problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/iZiaur/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
 | [0295-find-median-from-data-stream](https://github.com/iZiaur/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
@@ -686,6 +688,7 @@ A collection of LeetCode Problems Solved
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/iZiaur/LeetCode-Problems/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/iZiaur/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/iZiaur/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/iZiaur/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
