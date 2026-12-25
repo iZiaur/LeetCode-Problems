@@ -87,6 +87,7 @@ A collection of LeetCode Problems Solved
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/iZiaur/LeetCode-Problems/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/iZiaur/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/iZiaur/LeetCode-Problems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/iZiaur/LeetCode-Problems/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/iZiaur/LeetCode-Problems/tree/master/0973-k-closest-points-to-origin) |
@@ -951,6 +952,7 @@ A collection of LeetCode Problems Solved
 | [0572-subtree-of-another-tree](https://github.com/iZiaur/LeetCode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/iZiaur/LeetCode-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/iZiaur/LeetCode-Problems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/iZiaur/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/iZiaur/LeetCode-Problems/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0778-swim-in-rising-water) |
@@ -999,6 +1001,7 @@ A collection of LeetCode Problems Solved
 | [0547-number-of-provinces](https://github.com/iZiaur/LeetCode-Problems/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/iZiaur/LeetCode-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/iZiaur/LeetCode-Problems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/iZiaur/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/iZiaur/LeetCode-Problems/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0778-swim-in-rising-water) |
@@ -1034,6 +1037,7 @@ A collection of LeetCode Problems Solved
 | [0222-count-complete-tree-nodes](https://github.com/iZiaur/LeetCode-Problems/tree/master/0222-count-complete-tree-nodes) |
 | [0338-counting-bits](https://github.com/iZiaur/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0476-number-complement](https://github.com/iZiaur/LeetCode-Problems/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/iZiaur/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/iZiaur/LeetCode-Problems/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/iZiaur/LeetCode-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/iZiaur/LeetCode-Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
