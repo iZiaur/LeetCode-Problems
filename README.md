@@ -703,6 +703,7 @@ A collection of LeetCode Problems Solved
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/iZiaur/LeetCode-Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/iZiaur/LeetCode-Problems/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/iZiaur/LeetCode-Problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/iZiaur/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/iZiaur/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
 | [0778-swim-in-rising-water](https://github.com/iZiaur/LeetCode-Problems/tree/master/0778-swim-in-rising-water) |
@@ -1297,4 +1298,8 @@ A collection of LeetCode Problems Solved
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/iZiaur/LeetCode-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/iZiaur/LeetCode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
